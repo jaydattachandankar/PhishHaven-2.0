@@ -1,0 +1,11 @@
+﻿venv/
+**/venv/
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.env
+*.db
+data/raw/*.csv
+data/processed/*.csv
